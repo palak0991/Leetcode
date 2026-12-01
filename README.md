@@ -115,6 +115,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0070-climbing-stairs](https://github.com/palak0991/Leetcode/tree/master/0070-climbing-stairs) |
 | [0268-missing-number](https://github.com/palak0991/Leetcode/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/palak0991/Leetcode/tree/master/0509-fibonacci-number) |
+| [1201-ugly-number-iii](https://github.com/palak0991/Leetcode/tree/master/1201-ugly-number-iii) |
 | [1903-largest-odd-number-in-string](https://github.com/palak0991/Leetcode/tree/master/1903-largest-odd-number-in-string) |
 ## String
 |  |
@@ -245,6 +246,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0287-find-the-duplicate-number](https://github.com/palak0991/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/palak0991/Leetcode/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0852-peak-index-in-a-mountain-array](https://github.com/palak0991/Leetcode/tree/master/0852-peak-index-in-a-mountain-array) |
+| [1201-ugly-number-iii](https://github.com/palak0991/Leetcode/tree/master/1201-ugly-number-iii) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -510,6 +512,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/palak0991/Leetcode/tree/master/0062-unique-paths) |
+| [1201-ugly-number-iii](https://github.com/palak0991/Leetcode/tree/master/1201-ugly-number-iii) |
 ## Newton's Method
 |  |
 | ------- |
@@ -522,4 +525,24 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 |  |
 | ------- |
 | [1357-apply-discount-every-n-orders](https://github.com/palak0991/Leetcode/tree/master/1357-apply-discount-every-n-orders) |
+## Number Theory
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/palak0991/Leetcode/tree/master/1201-ugly-number-iii) |
+## Least Common Multiple
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/palak0991/Leetcode/tree/master/1201-ugly-number-iii) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/palak0991/Leetcode/tree/master/1201-ugly-number-iii) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/palak0991/Leetcode/tree/master/1201-ugly-number-iii) |
+## Inclusion-Exclusion Principle
+|  |
+| ------- |
+| [1201-ugly-number-iii](https://github.com/palak0991/Leetcode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
