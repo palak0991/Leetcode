@@ -116,6 +116,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0067-add-binary](https://github.com/palak0991/Leetcode/tree/master/0067-add-binary) |
 | [0069-sqrtx](https://github.com/palak0991/Leetcode/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/palak0991/Leetcode/tree/master/0070-climbing-stairs) |
+| [0089-gray-code](https://github.com/palak0991/Leetcode/tree/master/0089-gray-code) |
 | [0268-missing-number](https://github.com/palak0991/Leetcode/tree/master/0268-missing-number) |
 | [0509-fibonacci-number](https://github.com/palak0991/Leetcode/tree/master/0509-fibonacci-number) |
 | [1201-ugly-number-iii](https://github.com/palak0991/Leetcode/tree/master/1201-ugly-number-iii) |
@@ -280,6 +281,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0067-add-binary](https://github.com/palak0991/Leetcode/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/palak0991/Leetcode/tree/master/0078-subsets) |
+| [0089-gray-code](https://github.com/palak0991/Leetcode/tree/master/0089-gray-code) |
 | [0268-missing-number](https://github.com/palak0991/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/palak0991/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/palak0991/Leetcode/tree/master/0645-set-mismatch) |
@@ -491,6 +493,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0077-combinations](https://github.com/palak0991/Leetcode/tree/master/0077-combinations) |
 | [0078-subsets](https://github.com/palak0991/Leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/palak0991/Leetcode/tree/master/0079-word-search) |
+| [0089-gray-code](https://github.com/palak0991/Leetcode/tree/master/0089-gray-code) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
