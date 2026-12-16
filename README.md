@@ -50,6 +50,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0084-largest-rectangle-in-histogram](https://github.com/palak0991/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/palak0991/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0088-merge-sorted-array](https://github.com/palak0991/Leetcode/tree/master/0088-merge-sorted-array) |
+| [0090-subsets-ii](https://github.com/palak0991/Leetcode/tree/master/0090-subsets-ii) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/palak0991/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/palak0991/Leetcode/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0152-maximum-product-subarray](https://github.com/palak0991/Leetcode/tree/master/0152-maximum-product-subarray) |
@@ -291,6 +292,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0067-add-binary](https://github.com/palak0991/Leetcode/tree/master/0067-add-binary) |
 | [0078-subsets](https://github.com/palak0991/Leetcode/tree/master/0078-subsets) |
 | [0089-gray-code](https://github.com/palak0991/Leetcode/tree/master/0089-gray-code) |
+| [0090-subsets-ii](https://github.com/palak0991/Leetcode/tree/master/0090-subsets-ii) |
 | [0268-missing-number](https://github.com/palak0991/Leetcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/palak0991/Leetcode/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/palak0991/Leetcode/tree/master/0645-set-mismatch) |
@@ -504,6 +506,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0078-subsets](https://github.com/palak0991/Leetcode/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/palak0991/Leetcode/tree/master/0079-word-search) |
 | [0089-gray-code](https://github.com/palak0991/Leetcode/tree/master/0089-gray-code) |
+| [0090-subsets-ii](https://github.com/palak0991/Leetcode/tree/master/0090-subsets-ii) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
